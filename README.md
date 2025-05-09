@@ -1,1 +1,1 @@
-# Conference-Tracker
+# Conference Tracker
