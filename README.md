@@ -1,2 +1,2 @@
-# Conference Tracker
+# Conference and Journal Tracker
 
